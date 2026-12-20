@@ -1,0 +1,29 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guide SERVEUR — les 3 réflexes avant de mettre un serveur en ligne (liens vérifiés le 20/12/2026)</title><meta property="og:title" content="Guide SERVEUR — les 3 réflexes avant de mettre un serveur en ligne (liens vérifiés le 20/12/2026)"><meta property="og:description" content="Guide gratuit Max IA : étapes, demandes à copier-coller, liens officiels, coûts."><style>
+:root{--bg:#0a1226;--card:#121c38;--cy:#3ad0ff;--tx:#e8f1ff;--mu:#9fb3d6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:28px 20px 60px}.tag{display:inline-block;background:var(--cy);color:#04101f;font-weight:700;font-size:12px;letter-spacing:.08em;padding:4px 10px;border-radius:99px}
+h1{font-size:28px;line-height:1.2;margin:14px 0 6px}h2{color:var(--cy);font-size:19px;margin:28px 0 8px;border-bottom:1px solid #22335f;padding-bottom:4px}
+p,li{color:var(--tx)}a{color:var(--cy);word-break:break-all}pre{background:var(--card);border:1px solid #22335f;border-left:4px solid var(--cy);padding:12px 14px;border-radius:8px;white-space:pre-wrap;color:#fff;font:14px/1.5 ui-monospace,Menlo,monospace}code{background:var(--card);padding:1px 5px;border-radius:4px}
+.f{margin-top:36px;color:var(--mu);font-size:13px;border-top:1px solid #22335f;padding-top:12px}
+@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.w{padding:0}h2,pre{break-inside:avoid}}
+</style></head><body><div class="w"><span class="tag">RESSOURCE GRATUITE · MAX IA</span><h1>les 3 réflexes avant de mettre un serveur en ligne (liens vérifiés le 20/12/2026)</h1><p><b>Docs</b> : OpenSSH <a href="https://ubuntu.com/server/docs/openssh-server">https://ubuntu.com/server/docs/openssh-server</a> — Pare-feu UFW <a href="https://help.ubuntu.com/community/UFW">https://help.ubuntu.com/community/UFW</a></p>
+<h2>1. Connexion par clé SSH</h2>
+<ol>
+<li>Sur ton ordinateur : <code>ssh-keygen -t ed25519</code>, puis <code>ssh-copy-id utilisateur@ton-serveur</code>.</li>
+<li>Teste la connexion par clé dans UNE nouvelle fenêtre, sans fermer l'ancienne.</li>
+<li>Seulement ensuite, désactive le mot de passe dans la configuration SSH du serveur (PasswordAuthentication no) et recharge SSH.</li>
+</ol>
+<h2>2. Pare-feu : tout fermé sauf le nécessaire</h2>
+<pre>sudo ufw default deny incoming
+sudo ufw allow 22
+sudo ufw allow 443
+sudo ufw enable</pre>
+<p>Autorise le port SSH avant d'activer, sinon tu te coupes l'accès.</p>
+<h2>3. Secrets hors du site</h2>
+<p>Fichier .env, clés, mots de passe : jamais dans le dossier que le site expose. Utilise les variables du serveur.</p>
+<h2>Prompt de départ (à coller dans Claude Code)</h2>
+<pre>Relis la configuration de mon serveur (SSH, pare-feu, dossier du site) et liste ce qui est exposé par erreur. Ne modifie rien : propose d'abord un plan.</pre>
+<h2>Honnêteté</h2>
+<p>Docker peut ouvrir des ports malgré UFW : teste depuis l'extérieur. Sauvegarde avant de changer SSH.</p>
+<p><b>Règle d'or</b> : l'IA prépare, c'est toi qui valides.</p>
+<p><b>Suite</b> : suis @max.ia.officiel et commente le mot du prochain reel.</p><div class="f">Max IA · @max.ia.officiel · Guide préparé le 17/12/2026 à partir des sources officielles citées. Informations susceptibles d'évoluer : vérifie sur les pages officielles.</div></div></body></html>
