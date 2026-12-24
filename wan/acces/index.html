@@ -1,0 +1,36 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#07080D">
+<title>Ton guide WAN 2.2 · Max IA</title>
+<style>@font-face{font-family:Bricolage;src:url(../../assets/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Geist;src:url(../../assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--night:#07080D;--paper:#F6F3EC;--amber:#FFB84D;--coral:#FF6B4A;--magenta:#E040A0;--card:#12131c;--line:#2a2b3a;--mu:#a9a7b5;--sun:linear-gradient(110deg,#FFB84D,#FF6B4A 55%,#E040A0)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#3A1A33 0,transparent 60%),var(--night);color:var(--paper);font:17px/1.6 Geist,system-ui,sans-serif}
+.w{max-width:520px;margin:0 auto;padding:36px 18px}h1{font:700 clamp(26px,6.5vw,34px)/1.15 Bricolage,sans-serif;margin:8px 0 14px}
+img{width:46px;height:46px;border-radius:50%}label{display:block;margin:18px 0 6px;font-weight:600}
+input{width:100%;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--paper);font:inherit;min-height:48px}
+button{appearance:none;border:0;cursor:pointer;margin-top:14px;width:100%;background:var(--sun);color:#1a0b10;font:700 17px Geist,sans-serif;padding:14px;border-radius:10px;min-height:48px}
+button:disabled{opacity:.6}.m{margin-top:12px;color:var(--amber);min-height:1.4em}.c{margin-top:18px;color:var(--mu);font-size:14px}a{color:var(--amber)}</style></head><body><div class="w">
+<img src="../../assets/logo.png" alt="Max IA" width="46" height="46">
+<h1>Ton guide WAN 2.2 est prêt</h1>
+<p>Tape ton e-mail pour l'ouvrir.</p>
+<form id="f" novalidate><label for="e">Ton e-mail</label><input id="e" type="email" inputmode="email" autocomplete="email" placeholder="prenom@exemple.com" required>
+<button id="b" type="submit">Ouvrir le guide</button><div class="m" id="m" role="status"></div></form>
+<p class="c">En ouvrant le guide, tu acceptes que Max IA t'écrive de temps en temps (nouveaux guides). Un mail de désinscription suffit pour tout effacer. <a href="../../confidentialite/">Confidentialité</a></p>
+</div><script>
+(function(){
+var API="https://maxia.72-61-197-198.sslip.io/abonne",GUIDE="../",MOT="WAN",RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+var f=document.getElementById("f"),e=document.getElementById("e"),b=document.getElementById("b"),m=document.getElementById("m");
+function ouvrir(){location.href=GUIDE}
+function envoyer(mail){var c=new AbortController(),t=setTimeout(function(){c.abort()},7000);
+ return fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({email:mail,mot:MOT,accord:true}),signal:c.signal}).then(function(r){clearTimeout(t);return r})}
+f.addEventListener("submit",function(ev){ev.preventDefault();var mail=e.value.trim().toLowerCase();
+ if(!RE.test(mail)){m.textContent="Cette adresse ne semble pas valide. Vérifie-la.";return}
+ b.disabled=true;m.textContent="Un instant…";
+ envoyer(mail).then(function(r){
+  if(r.status===400){m.textContent="Cette adresse ne semble pas valide. Vérifie-la.";b.disabled=false;return}
+  if(r.ok){ouvrir();return}
+  throw new Error("serveur "+r.status)
+ }).catch(function(){ // enregistrement raté : la personne n'est JAMAIS bloquée, le guide s'ouvre ; l'adresse est gardée dans le navigateur et le contrôle (wan-controle) alerte
+  try{localStorage.setItem("maxia-mail-en-attente",mail)}catch(x){}
+  m.textContent="Ouverture du guide…";setTimeout(ouvrir,600)})});
+})();
+</script></body></html>
