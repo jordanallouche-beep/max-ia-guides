@@ -25,7 +25,7 @@ pre{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font:14.5px
 .suite{margin-top:34px;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
 .suite a.btn{display:inline-block;margin-top:8px;background:var(--sun);color:#1a0b10;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;min-height:44px}
 .pied{margin-top:26px;color:var(--mu);font-size:13px}
-@media print{body{background:#fff;color:#000}.copier,.haut,.suite{display:none}pre,p,li,h1,strong{color:#000}h2{color:#000}.prompt{border-color:#999}}</style></head><body><div class="w">
+@media print{body{background:#fff;color:#000}.copier,.haut,.suite,.pied{display:none}pre,p,li,h1,strong{color:#000}h2{color:#000}.prompt{border-color:#999}}</style></head><body><div class="w">
 <div class="top"><img src="../assets/logo.png" alt="Max IA" width="46" height="46"><div><div class="nom">max<span>ia</span></div><span class="tag">Ressource gratuite</span></div></div>
 <h1>Fabrique des vidéos avec Claude, sans filmer (OpenArt + Claude)</h1><div class="haut"><button type="button" class="copier" data-n="0">Copier le prompt</button><a class="pdf" href="guide-mcp.pdf">PDF</a></div>
 <p><strong>Ce que tu auras à la fin</strong> : un script + des images + une vidéo verticale 9:16 créés depuis une simple conversation avec Claude. <strong>Avant</strong> : un compte Claude (appli ou claude.ai) et un compte OpenArt. ⚠️ Se connecter est gratuit, mais <strong>générer des images/vidéos consomme des crédits OpenArt (payants)</strong>. Vérifie le prix sur <a href="https://openart.ai/suite/pricing" rel="noopener" target="_blank">https://openart.ai/suite/pricing</a> avant de générer. Temps : ~10 min. Source : page officielle <a href="https://openart.ai/mcp/" rel="noopener" target="_blank">https://openart.ai/mcp/</a> (relevée le 17/12/2026).</p>
@@ -56,12 +56,12 @@ Annonce-moi le nombre de crédits que ça va coûter avant chaque génération.<
 <ul>
 <li>Aucun gain n'est garanti. On a vu des vidéos qui promettent « une voiture en 28 jours » : ce chiffre n'est pas vérifiable. Une chaîne se construit avec de la régularité et de l'originalité.</li>
 <li>Les plateformes limitent la monétisation du contenu répétitif produit en masse, et indiquent d'étiqueter le contenu généré par IA.</li>
-<li>Prompt non encore essayé de bout en bout (il demande des crédits OpenArt) : essai à faire avec l'accord de Jordan avant publication.</li>
+<li>Ce prompt n'a pas été essayé de bout en bout : il demande des crédits OpenArt.</li>
 </ul>
 <div class="regle"><strong>Règle d'or</strong> : l'IA prépare, tu valides avant tout envoi, paiement ou suppression.</div>
 <p><strong>Suite</strong> : suis Max IA, une nouvelle vidéo chaque jour, commente le mot de la prochaine.</p>
 <div class="suite"><strong>Ce guide t'a servi ?</strong><br>Suis le compte pour le prochain outil IA, expliqué simplement.<br><a class="btn" href="https://www.instagram.com/max.ia.officiel/" rel="noopener">Suivre @max.ia.officiel</a></div>
-<p class="pied">Max IA · guide gratuit · aucun e-mail demandé, aucun suivi sur cette page.</p></div>
+<p class="pied">Max IA · guide gratuit · aucun suivi sur cette page.</p></div>
 <script>window.__PROMPTS=["Utilise OpenArt pour créer une vidéo verticale 9:16 de 45 secondes pour \u003cPLATEFORME : YouTube Shorts / Reels / TikTok>.\nSujet : \u003cTON SUJET, ex. « 3 règles absurdes dans une ville où personne ne ment »>.\nFormat : histoire courte avec UNE règle étrange posée dès la première seconde, une montée de tension, une chute surprenante.\nStyle visuel : \u003cSTYLE, ex. scènes 3D colorées et chaleureuses, personnages simples aux grands yeux expressifs>.\nContraintes : une coupe toutes les 2 à 3 secondes, gros sous-titres gras, personnages et décor cohérents d'une scène à l'autre.\nÉtapes : 1) écris le script scène par scène ; 2) montre-le-moi AVANT de générer ; 3) après mon accord, génère les images puis la vidéo ; 4) termine par une question qui donne envie de commenter.\nAnnonce-moi le nombre de crédits que ça va coûter avant chaque génération."];</script><script>(function(){var P=window.__PROMPTS||[];function copie(t,b){var fin=function(){var o=b.textContent;b.textContent='Copié ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1800)};
 if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(fin,function(){vieux(t);fin()})}else{vieux(t);fin()}}
 function vieux(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
