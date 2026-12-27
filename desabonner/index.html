@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#07080D">
+<title>Se désinscrire · Max IA</title>
+<style>:root{--night:#07080D;--paper:#F6F3EC;--amber:#FFB84D;--card:#12131c;--line:#2a2b3a}*{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--paper);font:17px/1.6 system-ui,sans-serif}.w{max-width:520px;margin:0 auto;padding:36px 18px}h1{font-size:28px;line-height:1.2}label{display:block;margin:18px 0 6px;font-weight:600}input{width:100%;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--paper);font:inherit;min-height:48px}button{margin-top:14px;width:100%;border:0;cursor:pointer;background:var(--amber);color:#1a0b10;font:700 17px system-ui;padding:14px;border-radius:10px;min-height:48px}.m{margin-top:12px;color:var(--amber);min-height:1.4em}</style></head><body><div class="w">
+<h1>Se désinscrire de l'e-mail de la semaine</h1>
+<p>Tape ton adresse : tu ne recevras plus d'e-mail de Max IA. Ça prend une seconde.</p>
+<form id="f" novalidate><label for="e">Ton e-mail</label><input id="e" type="email" inputmode="email" autocomplete="email" required>
+<button type="submit">Me désinscrire</button><div class="m" id="m" role="status"></div></form>
+</div><script>
+(function(){
+var API="https://maxia.72-61-197-198.sslip.io/desabonne",RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+var f=document.getElementById("f"),e=document.getElementById("e"),m=document.getElementById("m");
+f.addEventListener("submit",function(ev){ev.preventDefault();var mail=e.value.trim().toLowerCase();
+ if(!RE.test(mail)){m.textContent="Cette adresse ne semble pas valide.";return}
+ m.textContent="Un instant…";
+ fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({email:mail})})
+ .then(function(r){m.textContent=r.ok?"C'est fait : tu ne recevras plus d'e-mail.":"Ça n'a pas marché. Écris « STOP » en message privé sur Instagram (@max.ia.officiel)."})
+ .catch(function(){m.textContent="Ça n'a pas marché. Écris « STOP » en message privé sur Instagram (@max.ia.officiel)."})});
+})();
+</script></body></html>

@@ -1,0 +1,74 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#07080D">
+<title>NOCA : une IA qui clique et tape dans une machine à part · Max IA</title><meta name="description" content="Guide gratuit Max IA : étapes, prompt à copier-coller, liens vérifiés.">
+<meta property="og:type" content="article"><meta property="og:title" content="NOCA : une IA qui clique et tape dans une machine à part"><meta property="og:description" content="Ressource gratuite Max IA : le guide complet, prêt à copier-coller."><meta property="og:image" content="https://maxia.72-61-197-198.sslip.io/g/bulle/carte.png"><meta property="og:url" content="https://maxia.72-61-197-198.sslip.io/g/bulle/"><meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:Bricolage;src:url(../assets/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Geist;src:url(../assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:GeistMono;src:url(../assets/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--night:#07080D;--paper:#F6F3EC;--amber:#FFB84D;--coral:#FF6B4A;--magenta:#E040A0;--mint:#3DDC97;--card:#12131c;--line:#2a2b3a;--mu:#a9a7b5;--sun:linear-gradient(110deg,#FFB84D,#FF6B4A 55%,#E040A0)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#3A1A33 0,transparent 60%),var(--night);color:var(--paper);font:17px/1.6 Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:22px 18px 90px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:22px}.top img{width:46px;height:46px;border-radius:50%}
+.tag{display:inline-block;background:var(--sun);color:#1a0b10;font-weight:700;font-size:12px;letter-spacing:.09em;padding:5px 11px;border-radius:99px;text-transform:uppercase}
+.top .nom{font-family:Bricolage,sans-serif;font-weight:700;font-size:18px}.top .nom span{background:var(--sun);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font:700 clamp(27px,6.5vw,38px)/1.12 Bricolage,sans-serif;margin:6px 0 18px;letter-spacing:-.01em}
+h2{font:700 21px/1.25 Bricolage,sans-serif;margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--amber)}
+p,li{color:var(--paper)}li{margin:6px 0}ul,ol{padding-left:22px}a{color:var(--amber);word-break:break-word}strong{color:#fff}
+code{overflow-wrap:anywhere;font-family:GeistMono,ui-monospace,Menlo,monospace;font-size:.88em;background:var(--card);padding:2px 6px;border-radius:6px}
+.prompt{margin:16px 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:12px;overflow:hidden}
+.barre{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mu);letter-spacing:.04em;text-transform:uppercase}
+pre{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font:14.5px/1.55 GeistMono,ui-monospace,Menlo,monospace;color:#fff}
+.copier{appearance:none;border:0;cursor:pointer;background:var(--sun);color:#1a0b10;font:700 15px Geist,sans-serif;padding:11px 18px;border-radius:10px;min-height:44px;min-width:104px}
+.copier:active{transform:scale(.97)}.copier.ok{background:var(--mint)}
+.haut{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}.haut .copier{padding:13px 22px;font-size:16px}
+.pdf{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);color:var(--paper);text-decoration:none;font-weight:600}
+.regle{margin:22px 0;padding:14px 16px;border-radius:12px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.4)}
+.suite{margin-top:34px;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
+.suite a.btn{display:inline-block;margin-top:8px;background:var(--sun);color:#1a0b10;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;min-height:44px}
+.pied{margin-top:26px;color:var(--mu);font-size:13px}
+@media print{body{background:#fff;color:#000}.copier,.haut,.suite,.pied{display:none}pre,p,li,h1,strong{color:#000}h2{color:#000}.prompt{border-color:#999}}</style></head><body><div class="w">
+<div class="top"><img src="../assets/logo.png" alt="Max IA" width="46" height="46"><div><div class="nom">max<span>ia</span></div><span class="tag">Ressource gratuite</span></div></div>
+<h1>NOCA : une IA qui clique et tape dans une machine à part</h1><div class="haut"><button type="button" class="copier" data-n="0">Copier le guide</button><a class="pdf" href="guide-bulle.pdf">PDF</a></div>
+<p><strong>Ce que tu auras à la fin</strong> : NOCA, l'agent au code ouvert de Nvidia (licence Apache 2.0), qui travaille dans un bureau virtuel Ubuntu séparé de tes fichiers, et tu vois ce qu'il a fait.</p>
+<p><strong>À lire avant</strong> : c'est un kit de recherche, pas une application prête à l'emploi. Il faut aimer le terminal. Ce guide est tiré de la documentation officielle : nous n'avons pas installé NOCA nous-mêmes.</p>
+<h2>Ce qu'il faut avant</h2>
+<ul>
+<li>Un Mac à puce Apple, un PC Linux, ou Windows avec WSL2.</li>
+<li>Sur Mac : Docker avec Colima, Multipass et Cosign. De la place sur le disque pour la machine virtuelle.</li>
+<li>Une clé d'accès à un modèle d'IA et le nom de deux modèles (le même peut servir deux fois s'il sait lire des captures d'écran). La documentation prend le catalogue de Nvidia : <a href="https://build.nvidia.com" rel="noopener" target="_blank">https://build.nvidia.com</a></li>
+<li><strong>Prix</strong> : le code de NOCA est gratuit. Ton fournisseur de modèle peut te facturer chaque demande : vérifie son tarif avant.</li>
+</ul>
+<h2>Étapes (Mac à puce Apple)</h2>
+<ol>
+<li>Ouvre la page officielle : <a href="https://docs.nvidia.com/noca/docs/quickstart" rel="noopener" target="_blank">https://docs.nvidia.com/noca/docs/quickstart</a></li>
+<li>Installe les outils : <code>brew install docker colima cosign</code> puis <code>brew install --cask multipass</code></li>
+<li>Lance Docker : <code>colima start</code> puis <code>export DOCKER_HOST=&quot;unix://$HOME/.colima/default/docker.sock&quot;</code></li>
+<li>Installe la commande <code>noca</code> comme indiqué à l'étape 2 de la page officielle (elle donne le numéro de version à utiliser), puis <code>noca gateway start</code></li>
+<li>Branche ton modèle : étape 3 de la page officielle (ta clé se tape dans le terminal, jamais dans une conversation).</li>
+<li>Crée le bureau virtuel et le bac à sable : étapes 4 et 5 de la page officielle (la commande <code>noca vm create</code> fabrique une machine Ubuntu).</li>
+<li>Lance la première tâche d'exemple : demander à l'agent de décrire ce qu'il voit. Regarde ensuite la liste des actions enregistrées.</li>
+</ol>
+<h2>Les trois règles de sécurité</h2>
+<ul>
+<li><strong>Utilise la machine virtuelle</strong>, pas ton vrai ordinateur : NOCA sait aussi piloter une machine existante, et là il agit vraiment dessus.</li>
+<li><strong>Laisse les demandes d'accord allumées</strong> : par défaut, ce qui peut modifier la machine attend ton oui. L'option <code>--approve-tools</code> les coupe pour toute une tâche.</li>
+<li><strong>Ne mets rien de personnel</strong> dans le bureau virtuel (mots de passe, papiers, comptes).</li>
+</ul>
+<h2>Si ça coince</h2>
+<ul>
+<li><strong><code>multipass list</code> ne répond pas</strong> : relance Multipass, puis reprends.</li>
+<li><strong>La passerelle n'affiche pas « connected »</strong> : vérifie que Colima tourne et que <code>DOCKER_HOST</code> est bien défini dans la même fenêtre.</li>
+<li><strong>La tâche échoue au modèle</strong> : tes modèles doivent accepter les appels d'outils, et celui qui regarde l'écran doit accepter les images.</li>
+<li><strong>La tâche attend</strong> : elle te pose une question ou demande un accord ; regarde <code>noca task status</code>.</li>
+</ul>
+<h2>Honnêteté</h2>
+<ul>
+<li>Projet jeune et expérimental : des commandes peuvent changer. La page officielle fait foi.</li>
+<li>« Huit machines à la fois » est une démonstration de Nvidia, avec leurs moyens ; chaque machine virtuelle prend de la mémoire et du disque.</li>
+<li>Sources officielles : <a href="https://github.com/NVIDIA/NOCA" rel="noopener" target="_blank">https://github.com/NVIDIA/NOCA</a> , <a href="https://docs.nvidia.com/noca/docs/quickstart" rel="noopener" target="_blank">https://docs.nvidia.com/noca/docs/quickstart</a> , <a href="https://docs.nvidia.com/noca/docs/how-it-works/agent" rel="noopener" target="_blank">https://docs.nvidia.com/noca/docs/how-it-works/agent</a></li>
+</ul>
+<div class="suite"><strong>Ce guide t'a servi ?</strong><br>Suis le compte pour le prochain outil IA, expliqué simplement.<br><a class="btn" href="https://www.instagram.com/max.ia.officiel/" rel="noopener">Suivre @max.ia.officiel</a></div>
+<p class="pied">Max IA · guide gratuit · aucun suivi sur cette page.</p></div>
+<script>window.__PROMPTS=["Ce que tu auras à la fin : NOCA, l'agent au code ouvert de Nvidia (licence Apache 2.0), qui travaille dans un bureau virtuel Ubuntu séparé de tes fichiers, et tu vois ce qu'il a fait.\n\nÀ lire avant : c'est un kit de recherche, pas une application prête à l'emploi. Il faut aimer le terminal. Ce guide est tiré de la documentation officielle : nous n'avons pas installé NOCA nous-mêmes.\n\n## Ce qu'il faut avant\n- Un Mac à puce Apple, un PC Linux, ou Windows avec WSL2.\n- Sur Mac : Docker avec Colima, Multipass et Cosign. De la place sur le disque pour la machine virtuelle.\n- Une clé d'accès à un modèle d'IA et le nom de deux modèles (le même peut servir deux fois s'il sait lire des captures d'écran). La documentation prend le catalogue de Nvidia : https://build.nvidia.com\n- Prix : le code de NOCA est gratuit. Ton fournisseur de modèle peut te facturer chaque demande : vérifie son tarif avant.\n\n## Étapes (Mac à puce Apple)\n1. Ouvre la page officielle : https://docs.nvidia.com/noca/docs/quickstart\n2. Installe les outils : `brew install docker colima cosign` puis `brew install --cask multipass`\n3. Lance Docker : `colima start` puis `export DOCKER_HOST=\"unix://$HOME/.colima/default/docker.sock\"`\n4. Installe la commande `noca` comme indiqué à l'étape 2 de la page officielle (elle donne le numéro de version à utiliser), puis `noca gateway start`\n5. Branche ton modèle : étape 3 de la page officielle (ta clé se tape dans le terminal, jamais dans une conversation).\n6. Crée le bureau virtuel et le bac à sable : étapes 4 et 5 de la page officielle (la commande `noca vm create` fabrique une machine Ubuntu).\n7. Lance la première tâche d'exemple : demander à l'agent de décrire ce qu'il voit. Regarde ensuite la liste des actions enregistrées.\n\n## Les trois règles de sécurité\n- Utilise la machine virtuelle, pas ton vrai ordinateur : NOCA sait aussi piloter une machine existante, et là il agit vraiment dessus.\n- Laisse les demandes d'accord allumées : par défaut, ce qui peut modifier la machine attend ton oui. L'option `--approve-tools` les coupe pour toute une tâche.\n- Ne mets rien de personnel dans le bureau virtuel (mots de passe, papiers, comptes).\n\n## Si ça coince\n- `multipass list` ne répond pas : relance Multipass, puis reprends.\n- La passerelle n'affiche pas « connected » : vérifie que Colima tourne et que `DOCKER_HOST` est bien défini dans la même fenêtre.\n- La tâche échoue au modèle : tes modèles doivent accepter les appels d'outils, et celui qui regarde l'écran doit accepter les images.\n- La tâche attend : elle te pose une question ou demande un accord ; regarde `noca task status`.\n\n## Honnêteté\n- Projet jeune et expérimental : des commandes peuvent changer. La page officielle fait foi.\n- « Huit machines à la fois » est une démonstration de Nvidia, avec leurs moyens ; chaque machine virtuelle prend de la mémoire et du disque.\n- Sources officielles : https://github.com/NVIDIA/NOCA , https://docs.nvidia.com/noca/docs/quickstart , https://docs.nvidia.com/noca/docs/how-it-works/agent"];</script><script>(function(){var P=window.__PROMPTS||[];function copie(t,b){var fin=function(){var o=b.textContent;b.textContent='Copié ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1800)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(fin,function(){vieux(t);fin()})}else{vieux(t);fin()}}
+function vieux(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+document.addEventListener('click',function(e){var b=e.target.closest('.copier');if(!b)return;var n=b.getAttribute('data-n');copie(n==='tous'?P.join('\n\n---\n\n'):P[+n],b)})})();</script></body></html>

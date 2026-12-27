@@ -1,0 +1,76 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#07080D">
+<title>Fais créer un objet 3D en pixel art par Claude · Max IA</title><meta name="description" content="Guide gratuit Max IA : étapes, prompt à copier-coller, liens vérifiés.">
+<meta property="og:type" content="article"><meta property="og:title" content="Fais créer un objet 3D en pixel art par Claude"><meta property="og:description" content="Ressource gratuite Max IA : le guide complet, prêt à copier-coller."><meta property="og:image" content="https://maxia.72-61-197-198.sslip.io/g/pixel/carte.png"><meta property="og:url" content="https://maxia.72-61-197-198.sslip.io/g/pixel/"><meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:Bricolage;src:url(../assets/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Geist;src:url(../assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:GeistMono;src:url(../assets/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--night:#07080D;--paper:#F6F3EC;--amber:#FFB84D;--coral:#FF6B4A;--magenta:#E040A0;--mint:#3DDC97;--card:#12131c;--line:#2a2b3a;--mu:#a9a7b5;--sun:linear-gradient(110deg,#FFB84D,#FF6B4A 55%,#E040A0)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#3A1A33 0,transparent 60%),var(--night);color:var(--paper);font:17px/1.6 Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:22px 18px 90px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:22px}.top img{width:46px;height:46px;border-radius:50%}
+.tag{display:inline-block;background:var(--sun);color:#1a0b10;font-weight:700;font-size:12px;letter-spacing:.09em;padding:5px 11px;border-radius:99px;text-transform:uppercase}
+.top .nom{font-family:Bricolage,sans-serif;font-weight:700;font-size:18px}.top .nom span{background:var(--sun);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font:700 clamp(27px,6.5vw,38px)/1.12 Bricolage,sans-serif;margin:6px 0 18px;letter-spacing:-.01em}
+h2{font:700 21px/1.25 Bricolage,sans-serif;margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--amber)}
+p,li{color:var(--paper)}li{margin:6px 0}ul,ol{padding-left:22px}a{color:var(--amber);word-break:break-word}strong{color:#fff}
+code{overflow-wrap:anywhere;font-family:GeistMono,ui-monospace,Menlo,monospace;font-size:.88em;background:var(--card);padding:2px 6px;border-radius:6px}
+.prompt{margin:16px 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:12px;overflow:hidden}
+.barre{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mu);letter-spacing:.04em;text-transform:uppercase}
+pre{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font:14.5px/1.55 GeistMono,ui-monospace,Menlo,monospace;color:#fff}
+.copier{appearance:none;border:0;cursor:pointer;background:var(--sun);color:#1a0b10;font:700 15px Geist,sans-serif;padding:11px 18px;border-radius:10px;min-height:44px;min-width:104px}
+.copier:active{transform:scale(.97)}.copier.ok{background:var(--mint)}
+.haut{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}.haut .copier{padding:13px 22px;font-size:16px}
+.pdf{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);color:var(--paper);text-decoration:none;font-weight:600}
+.regle{margin:22px 0;padding:14px 16px;border-radius:12px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.4)}
+.suite{margin-top:34px;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
+.suite a.btn{display:inline-block;margin-top:8px;background:var(--sun);color:#1a0b10;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;min-height:44px}
+.pied{margin-top:26px;color:var(--mu);font-size:13px}
+@media print{body{background:#fff;color:#000}.copier,.haut,.suite,.pied{display:none}pre,p,li,h1,strong{color:#000}h2{color:#000}.prompt{border-color:#999}}</style></head><body><div class="w">
+<div class="top"><img src="../assets/logo.png" alt="Max IA" width="46" height="46"><div><div class="nom">max<span>ia</span></div><span class="tag">Ressource gratuite</span></div></div>
+<h1>Fais créer un objet 3D en pixel art par Claude</h1><div class="haut"><button type="button" class="copier" data-n="0">Copier le guide</button><a class="pdf" href="guide-pixel.pdf">PDF</a></div>
+<p><strong>Ce que tu auras à la fin</strong> : un objet en 3D, dessiné en pixel art, qui tourne dans ton navigateur (par exemple une épée de glace). Tu décris l'objet, Claude écrit le code. D'après l'auteur, ce que tu crées est à toi.</p>
+<p><strong>À lire avant</strong> : le skill est gratuit (licence MIT), mais <strong>Claude Code ne l'est pas</strong> : l'offre gratuite de claude.ai ne le comprend pas. Il faut un compte Pro, Max, Ultra, Team, Enterprise ou Console (ou un accès par un fournisseur comme Amazon Bedrock). Si tu n'as rien de tout ça, ne paie pas juste pour essayer sans avoir lu la suite.</p>
+<h2>Ce qu'il faut avant</h2>
+<ul>
+<li>Claude Code installé : <a href="https://code.claude.com/docs/en/setup" rel="noopener" target="_blank">https://code.claude.com/docs/en/setup</a></li>
+<li>Node 20.19 ou plus récent : <a href="https://nodejs.org/en/download" rel="noopener" target="_blank">https://nodejs.org/en/download</a></li>
+<li>Chrome ou Edge avec WebGPU (la technique 3D utilisée par les exemples du skill).</li>
+<li>L'auteur dit avoir testé sur Windows ; macOS et Linux devraient marcher aussi, sans garantie.</li>
+<li><strong>Prix</strong> : skill 0 € ; Claude Code : voir ci-dessus.</li>
+</ul>
+<h2>Étapes</h2>
+<ol>
+<li>Ouvre la page officielle du skill : <a href="https://github.com/aimrdy/dotta-experiments" rel="noopener" target="_blank">https://github.com/aimrdy/dotta-experiments</a></li>
+<li>Ouvre Claude Code dans un dossier vide.</li>
+<li>Installe le skill en tapant ces deux commandes, l'une après l'autre :</li>
+</ol>
+<ul>
+<li><code>/plugin marketplace add aimrdy/dotta-experiments</code></li>
+<li><code>/plugin install dotta-experiments@dotta-experiments</code></li>
+</ul>
+<ol>
+<li>Demande ton objet avec des mots simples, par exemple : « Fais-moi une épée de glace comme le katana ».</li>
+<li>Laisse Claude travailler. Le skill lui demande de regarder l'objet sous tous les angles et de corriger ce qui ne va pas.</li>
+<li>Ouvre le résultat à l'adresse que Claude t'indique, fais-le tourner à la souris, puis demande tes retouches en français (couleurs, forme, effets).</li>
+</ol>
+<h2>Si ça coince</h2>
+<ul>
+<li><strong>Écran vide</strong> : vérifie que tu es sur Chrome ou Edge à jour (WebGPU).</li>
+<li><strong>Commande <code>claude</code> introuvable</strong> : suis l'aide d'installation sur <a href="https://code.claude.com/docs/en/setup" rel="noopener" target="_blank">https://code.claude.com/docs/en/setup</a></li>
+<li><strong>Le rendu est moins beau que les démos</strong> : dis précisément à Claude ce qui ne va pas et redemande une passe.</li>
+</ul>
+<h2>Honnêteté</h2>
+<ul>
+<li>Notre essai filmé n'est pas le projet complet : une seule page, en WebGL au lieu de WebGPU, écrite en un seul essai à partir d'une demande détaillée, sans retouche.</li>
+<li>Cette page d'essai a besoin d'internet pour charger la bibliothèque 3D (Three.js).</li>
+<li>Ce n'est pas un logiciel autonome : c'est une consigne que Claude suit. Le résultat peut changer d'une fois à l'autre.</li>
+<li>Sources officielles : <a href="https://github.com/aimrdy/dotta-experiments" rel="noopener" target="_blank">https://github.com/aimrdy/dotta-experiments</a>, <a href="https://code.claude.com/docs/en/setup" rel="noopener" target="_blank">https://code.claude.com/docs/en/setup</a></li>
+</ul>
+<h2>La règle d'or</h2>
+<p>Avant d'installer un skill trouvé sur internet, lis ce qu'il contient, et ne lui donne jamais de mot de passe ni de données privées.</p>
+<div class="suite"><strong>Ce guide t'a servi ?</strong><br>Suis le compte pour le prochain outil IA, expliqué simplement.<br><a class="btn" href="https://www.instagram.com/max.ia.officiel/" rel="noopener">Suivre @max.ia.officiel</a></div>
+<p class="pied">Max IA · guide gratuit · aucun suivi sur cette page.</p></div>
+<script>window.__PROMPTS=["Ce que tu auras à la fin : un objet en 3D, dessiné en pixel art, qui tourne dans ton navigateur (par exemple une épée de glace). Tu décris l'objet, Claude écrit le code. D'après l'auteur, ce que tu crées est à toi.\n\nÀ lire avant : le skill est gratuit (licence MIT), mais Claude Code ne l'est pas : l'offre gratuite de claude.ai ne le comprend pas. Il faut un compte Pro, Max, Ultra, Team, Enterprise ou Console (ou un accès par un fournisseur comme Amazon Bedrock). Si tu n'as rien de tout ça, ne paie pas juste pour essayer sans avoir lu la suite.\n\n## Ce qu'il faut avant\n- Claude Code installé : https://code.claude.com/docs/en/setup\n- Node 20.19 ou plus récent : https://nodejs.org/en/download\n- Chrome ou Edge avec WebGPU (la technique 3D utilisée par les exemples du skill).\n- L'auteur dit avoir testé sur Windows ; macOS et Linux devraient marcher aussi, sans garantie.\n- Prix : skill 0 € ; Claude Code : voir ci-dessus.\n\n## Étapes\n1. Ouvre la page officielle du skill : https://github.com/aimrdy/dotta-experiments\n2. Ouvre Claude Code dans un dossier vide.\n3. Installe le skill en tapant ces deux commandes, l'une après l'autre :\n   - `/plugin marketplace add aimrdy/dotta-experiments`\n   - `/plugin install dotta-experiments@dotta-experiments`\n4. Demande ton objet avec des mots simples, par exemple : « Fais-moi une épée de glace comme le katana ».\n5. Laisse Claude travailler. Le skill lui demande de regarder l'objet sous tous les angles et de corriger ce qui ne va pas.\n6. Ouvre le résultat à l'adresse que Claude t'indique, fais-le tourner à la souris, puis demande tes retouches en français (couleurs, forme, effets).\n\n## Si ça coince\n- Écran vide : vérifie que tu es sur Chrome ou Edge à jour (WebGPU).\n- Commande `claude` introuvable : suis l'aide d'installation sur https://code.claude.com/docs/en/setup\n- Le rendu est moins beau que les démos : dis précisément à Claude ce qui ne va pas et redemande une passe.\n\n## Honnêteté\n- Notre essai filmé n'est pas le projet complet : une seule page, en WebGL au lieu de WebGPU, écrite en un seul essai à partir d'une demande détaillée, sans retouche.\n- Cette page d'essai a besoin d'internet pour charger la bibliothèque 3D (Three.js).\n- Ce n'est pas un logiciel autonome : c'est une consigne que Claude suit. Le résultat peut changer d'une fois à l'autre.\n- Sources officielles : https://github.com/aimrdy/dotta-experiments, https://code.claude.com/docs/en/setup\n\n## La règle d'or\nAvant d'installer un skill trouvé sur internet, lis ce qu'il contient, et ne lui donne jamais de mot de passe ni de données privées."];</script><script>(function(){var P=window.__PROMPTS||[];function copie(t,b){var fin=function(){var o=b.textContent;b.textContent='Copié ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1800)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(fin,function(){vieux(t);fin()})}else{vieux(t);fin()}}
+function vieux(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+document.addEventListener('click',function(e){var b=e.target.closest('.copier');if(!b)return;var n=b.getAttribute('data-n');copie(n==='tous'?P.join('\n\n---\n\n'):P[+n],b)})})();</script></body></html>

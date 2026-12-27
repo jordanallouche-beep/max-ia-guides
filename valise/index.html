@@ -1,0 +1,69 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#07080D">
+<title>Passe de ChatGPT à Claude sans repartir de zéro · Max IA</title><meta name="description" content="Guide gratuit Max IA : étapes, prompt à copier-coller, liens vérifiés.">
+<meta property="og:type" content="article"><meta property="og:title" content="Passe de ChatGPT à Claude sans repartir de zéro"><meta property="og:description" content="Ressource gratuite Max IA : le guide complet, prêt à copier-coller."><meta property="og:image" content="https://maxia.72-61-197-198.sslip.io/g/valise/carte.png"><meta property="og:url" content="https://maxia.72-61-197-198.sslip.io/g/valise/"><meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:Bricolage;src:url(../assets/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Geist;src:url(../assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:GeistMono;src:url(../assets/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--night:#07080D;--paper:#F6F3EC;--amber:#FFB84D;--coral:#FF6B4A;--magenta:#E040A0;--mint:#3DDC97;--card:#12131c;--line:#2a2b3a;--mu:#a9a7b5;--sun:linear-gradient(110deg,#FFB84D,#FF6B4A 55%,#E040A0)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#3A1A33 0,transparent 60%),var(--night);color:var(--paper);font:17px/1.6 Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:22px 18px 90px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:22px}.top img{width:46px;height:46px;border-radius:50%}
+.tag{display:inline-block;background:var(--sun);color:#1a0b10;font-weight:700;font-size:12px;letter-spacing:.09em;padding:5px 11px;border-radius:99px;text-transform:uppercase}
+.top .nom{font-family:Bricolage,sans-serif;font-weight:700;font-size:18px}.top .nom span{background:var(--sun);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font:700 clamp(27px,6.5vw,38px)/1.12 Bricolage,sans-serif;margin:6px 0 18px;letter-spacing:-.01em}
+h2{font:700 21px/1.25 Bricolage,sans-serif;margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--amber)}
+p,li{color:var(--paper)}li{margin:6px 0}ul,ol{padding-left:22px}a{color:var(--amber);word-break:break-word}strong{color:#fff}
+code{overflow-wrap:anywhere;font-family:GeistMono,ui-monospace,Menlo,monospace;font-size:.88em;background:var(--card);padding:2px 6px;border-radius:6px}
+.prompt{margin:16px 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:12px;overflow:hidden}
+.barre{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mu);letter-spacing:.04em;text-transform:uppercase}
+pre{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font:14.5px/1.55 GeistMono,ui-monospace,Menlo,monospace;color:#fff}
+.copier{appearance:none;border:0;cursor:pointer;background:var(--sun);color:#1a0b10;font:700 15px Geist,sans-serif;padding:11px 18px;border-radius:10px;min-height:44px;min-width:104px}
+.copier:active{transform:scale(.97)}.copier.ok{background:var(--mint)}
+.haut{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}.haut .copier{padding:13px 22px;font-size:16px}
+.pdf{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);color:var(--paper);text-decoration:none;font-weight:600}
+.regle{margin:22px 0;padding:14px 16px;border-radius:12px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.4)}
+.suite{margin-top:34px;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
+.suite a.btn{display:inline-block;margin-top:8px;background:var(--sun);color:#1a0b10;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;min-height:44px}
+.pied{margin-top:26px;color:var(--mu);font-size:13px}
+@media print{body{background:#fff;color:#000}.copier,.haut,.suite,.pied{display:none}pre,p,li,h1,strong{color:#000}h2{color:#000}.prompt{border-color:#999}}</style></head><body><div class="w">
+<div class="top"><img src="../assets/logo.png" alt="Max IA" width="46" height="46"><div><div class="nom">max<span>ia</span></div><span class="tag">Ressource gratuite</span></div></div>
+<h1>Passe de ChatGPT à Claude sans repartir de zéro</h1><div class="haut"><button type="button" class="copier" data-n="0">Copier le guide</button><a class="pdf" href="guide-valise.pdf">PDF</a></div>
+<p><strong>Ce que tu auras à la fin</strong> : Claude garde en mémoire une partie de ce que ChatGPT savait de toi (ta façon de travailler, tes préférences, tes projets), sans tout réexpliquer.</p>
+<p><strong>À lire avant</strong> : l'import de mémoire est <strong>expérimental</strong>. Claude peut ne pas tout reprendre. Sa mémoire est surtout tournée vers le travail : des détails personnels sans lien avec le travail peuvent être laissés de côté.</p>
+<h2>Ce qu'il faut avant</h2>
+<ul>
+<li>Ton compte ChatGPT (ou une autre IA qui a une mémoire sur toi).</li>
+<li>Un compte Claude, sur le web (<a href="https://claude.ai" rel="noopener" target="_blank">https://claude.ai</a>) ou l'appli ordinateur Claude Desktop.</li>
+<li><strong>Prix</strong> : 0 € possible. L'import de mémoire est disponible sur le plan gratuit (Free), et aussi sur les plans payants.</li>
+</ul>
+<h2>Étapes</h2>
+<ol>
+<li>Va sur <a href="https://claude.com/fr/import-memory" rel="noopener" target="_blank">https://claude.com/fr/import-memory</a> et copie la requête proposée (bouton « Copier la requête »). Elle est aussi écrite à l'étape 1 de l'aide officielle : <a href="https://support.claude.com/fr/articles/12123587-importer-et-exporter-votre-memoire-depuis-claude" rel="noopener" target="_blank">https://support.claude.com/fr/articles/12123587-importer-et-exporter-votre-memoire-depuis-claude</a></li>
+<li>Colle cette requête dans une conversation ChatGPT et envoie. L'IA liste ce qu'elle a mémorisé sur toi, dans un bloc de texte.</li>
+<li>Relis ce texte. Retire tout ce que tu ne veux pas donner à Claude (informations sensibles, détails sur d'autres personnes).</li>
+<li>Copie le texte.</li>
+<li>Dans Claude, ouvre <strong>Paramètres &gt; Votre Claude</strong> puis choisis <strong>Importer</strong>.</li>
+<li>Colle le texte et clique sur <strong>Ajouter à la mémoire</strong>.</li>
+<li>Vérifie dans le panneau de mémoire ce que Claude a retenu. Ajoute ou corrige à la main ce qui manque.</li>
+</ol>
+<h2>Si ça coince</h2>
+<ul>
+<li><strong>Tu ne vois pas « Votre Claude »</strong> : certains comptes ont encore l'ancienne version de la mémoire. L'aide officielle a une partie pour eux (« Informations pour les utilisateurs de mémoire héritée »). Sur cette ancienne version, l'import peut mettre jusqu'à 24 heures à apparaître.</li>
+<li><strong>La liste de ChatGPT semble incomplète</strong> : demande-lui si la liste est complète, et de continuer sinon.</li>
+<li><strong>Claude n'a pas tout repris</strong> : c'est possible, la fonction est expérimentale. Dis-lui dans une conversation ce que tu veux qu'il retienne.</li>
+<li><strong>Entreprise</strong> : sur certaines organisations Enterprise restées sur l'ancienne mémoire, l'import n'est pas disponible.</li>
+</ul>
+<h2>Honnêteté</h2>
+<ul>
+<li>Ce n'est pas un transfert de tes conversations : c'est un résumé de ce que ton ancienne IA a mémorisé.</li>
+<li>La recherche dans tes anciennes conversations Claude est réservée aux plans payants.</li>
+<li>Tu peux voir, corriger et effacer ce que Claude retient dans ses paramètres.</li>
+<li>Sources officielles : <a href="https://claude.com/fr/import-memory" rel="noopener" target="_blank">https://claude.com/fr/import-memory</a>, <a href="https://support.claude.com/fr/articles/12123587-importer-et-exporter-votre-memoire-depuis-claude" rel="noopener" target="_blank">https://support.claude.com/fr/articles/12123587-importer-et-exporter-votre-memoire-depuis-claude</a>, <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context" rel="noopener" target="_blank">https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context</a></li>
+</ul>
+<div class="regle"><strong>Règle d'or</strong> : relis toujours ce que tu colles. Jamais de mot de passe, de numéro de carte ni d'information privée sur quelqu'un d'autre.</div>
+<div class="suite"><strong>Ce guide t'a servi ?</strong><br>Suis le compte pour le prochain outil IA, expliqué simplement.<br><a class="btn" href="https://www.instagram.com/max.ia.officiel/" rel="noopener">Suivre @max.ia.officiel</a></div>
+<p class="pied">Max IA · guide gratuit · aucun suivi sur cette page.</p></div>
+<script>window.__PROMPTS=["Ce que tu auras à la fin : Claude garde en mémoire une partie de ce que ChatGPT savait de toi (ta façon de travailler, tes préférences, tes projets), sans tout réexpliquer.\n\nÀ lire avant : l'import de mémoire est expérimental. Claude peut ne pas tout reprendre. Sa mémoire est surtout tournée vers le travail : des détails personnels sans lien avec le travail peuvent être laissés de côté.\n\n## Ce qu'il faut avant\n- Ton compte ChatGPT (ou une autre IA qui a une mémoire sur toi).\n- Un compte Claude, sur le web (https://claude.ai) ou l'appli ordinateur Claude Desktop.\n- Prix : 0 € possible. L'import de mémoire est disponible sur le plan gratuit (Free), et aussi sur les plans payants.\n\n## Étapes\n1. Va sur https://claude.com/fr/import-memory et copie la requête proposée (bouton « Copier la requête »). Elle est aussi écrite à l'étape 1 de l'aide officielle : https://support.claude.com/fr/articles/12123587-importer-et-exporter-votre-memoire-depuis-claude\n2. Colle cette requête dans une conversation ChatGPT et envoie. L'IA liste ce qu'elle a mémorisé sur toi, dans un bloc de texte.\n3. Relis ce texte. Retire tout ce que tu ne veux pas donner à Claude (informations sensibles, détails sur d'autres personnes).\n4. Copie le texte.\n5. Dans Claude, ouvre Paramètres > Votre Claude puis choisis Importer.\n6. Colle le texte et clique sur Ajouter à la mémoire.\n7. Vérifie dans le panneau de mémoire ce que Claude a retenu. Ajoute ou corrige à la main ce qui manque.\n\n## Si ça coince\n- Tu ne vois pas « Votre Claude » : certains comptes ont encore l'ancienne version de la mémoire. L'aide officielle a une partie pour eux (« Informations pour les utilisateurs de mémoire héritée »). Sur cette ancienne version, l'import peut mettre jusqu'à 24 heures à apparaître.\n- La liste de ChatGPT semble incomplète : demande-lui si la liste est complète, et de continuer sinon.\n- Claude n'a pas tout repris : c'est possible, la fonction est expérimentale. Dis-lui dans une conversation ce que tu veux qu'il retienne.\n- Entreprise : sur certaines organisations Enterprise restées sur l'ancienne mémoire, l'import n'est pas disponible.\n\n## Honnêteté\n- Ce n'est pas un transfert de tes conversations : c'est un résumé de ce que ton ancienne IA a mémorisé.\n- La recherche dans tes anciennes conversations Claude est réservée aux plans payants.\n- Tu peux voir, corriger et effacer ce que Claude retient dans ses paramètres.\n- Sources officielles : https://claude.com/fr/import-memory, https://support.claude.com/fr/articles/12123587-importer-et-exporter-votre-memoire-depuis-claude, https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context\n\nRègle d'or : relis toujours ce que tu colles. Jamais de mot de passe, de numéro de carte ni d'information privée sur quelqu'un d'autre."];</script><script>(function(){var P=window.__PROMPTS||[];function copie(t,b){var fin=function(){var o=b.textContent;b.textContent='Copié ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1800)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(fin,function(){vieux(t);fin()})}else{vieux(t);fin()}}
+function vieux(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+document.addEventListener('click',function(e){var b=e.target.closest('.copier');if(!b)return;var n=b.getAttribute('data-n');copie(n==='tous'?P.join('\n\n---\n\n'):P[+n],b)})})();</script></body></html>

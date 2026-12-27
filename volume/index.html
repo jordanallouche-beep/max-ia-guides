@@ -1,0 +1,69 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#07080D">
+<title>TRELLIS.2 : transforme la photo d'un objet en fichier 3D · Max IA</title><meta name="description" content="Guide gratuit Max IA : étapes, prompt à copier-coller, liens vérifiés.">
+<meta property="og:type" content="article"><meta property="og:title" content="TRELLIS.2 : transforme la photo d'un objet en fichier 3D"><meta property="og:description" content="Ressource gratuite Max IA : le guide complet, prêt à copier-coller."><meta property="og:image" content="https://maxia.72-61-197-198.sslip.io/g/volume/carte.png"><meta property="og:url" content="https://maxia.72-61-197-198.sslip.io/g/volume/"><meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:Bricolage;src:url(../assets/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Geist;src:url(../assets/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:GeistMono;src:url(../assets/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--night:#07080D;--paper:#F6F3EC;--amber:#FFB84D;--coral:#FF6B4A;--magenta:#E040A0;--mint:#3DDC97;--card:#12131c;--line:#2a2b3a;--mu:#a9a7b5;--sun:linear-gradient(110deg,#FFB84D,#FF6B4A 55%,#E040A0)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#3A1A33 0,transparent 60%),var(--night);color:var(--paper);font:17px/1.6 Geist,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:22px 18px 90px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:22px}.top img{width:46px;height:46px;border-radius:50%}
+.tag{display:inline-block;background:var(--sun);color:#1a0b10;font-weight:700;font-size:12px;letter-spacing:.09em;padding:5px 11px;border-radius:99px;text-transform:uppercase}
+.top .nom{font-family:Bricolage,sans-serif;font-weight:700;font-size:18px}.top .nom span{background:var(--sun);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font:700 clamp(27px,6.5vw,38px)/1.12 Bricolage,sans-serif;margin:6px 0 18px;letter-spacing:-.01em}
+h2{font:700 21px/1.25 Bricolage,sans-serif;margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--amber)}
+p,li{color:var(--paper)}li{margin:6px 0}ul,ol{padding-left:22px}a{color:var(--amber);word-break:break-word}strong{color:#fff}
+code{overflow-wrap:anywhere;font-family:GeistMono,ui-monospace,Menlo,monospace;font-size:.88em;background:var(--card);padding:2px 6px;border-radius:6px}
+.prompt{margin:16px 0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:12px;overflow:hidden}
+.barre{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mu);letter-spacing:.04em;text-transform:uppercase}
+pre{margin:0;padding:14px;white-space:pre-wrap;word-break:break-word;font:14.5px/1.55 GeistMono,ui-monospace,Menlo,monospace;color:#fff}
+.copier{appearance:none;border:0;cursor:pointer;background:var(--sun);color:#1a0b10;font:700 15px Geist,sans-serif;padding:11px 18px;border-radius:10px;min-height:44px;min-width:104px}
+.copier:active{transform:scale(.97)}.copier.ok{background:var(--mint)}
+.haut{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}.haut .copier{padding:13px 22px;font-size:16px}
+.pdf{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);color:var(--paper);text-decoration:none;font-weight:600}
+.regle{margin:22px 0;padding:14px 16px;border-radius:12px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.4)}
+.suite{margin-top:34px;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center}
+.suite a.btn{display:inline-block;margin-top:8px;background:var(--sun);color:#1a0b10;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;min-height:44px}
+.pied{margin-top:26px;color:var(--mu);font-size:13px}
+@media print{body{background:#fff;color:#000}.copier,.haut,.suite,.pied{display:none}pre,p,li,h1,strong{color:#000}h2{color:#000}.prompt{border-color:#999}}</style></head><body><div class="w">
+<div class="top"><img src="../assets/logo.png" alt="Max IA" width="46" height="46"><div><div class="nom">max<span>ia</span></div><span class="tag">Ressource gratuite</span></div></div>
+<h1>TRELLIS.2 : transforme la photo d'un objet en fichier 3D</h1><div class="haut"><button type="button" class="copier" data-n="0">Copier le guide</button><a class="pdf" href="guide-volume.pdf">PDF</a></div>
+<p><strong>Ce que tu auras à la fin</strong> : un fichier 3D au format GLB, créé par une IA à partir d'une seule image. Le modèle est publié par Microsoft sous licence MIT.</p>
+<p><strong>À lire avant</strong> : un compte Hugging Face gratuit est nécessaire. Sans compte, le quota est de 2 minutes par jour, alors que la page en réserve 4 (240 secondes) pour démarrer. Avec un compte gratuit, tu as 5 minutes de calcul par jour : ça fait peu d'essais.</p>
+<h2>Ce qu'il faut avant</h2>
+<ul>
+<li>Un navigateur et un compte Hugging Face gratuit : <a href="https://huggingface.co/join" rel="noopener" target="_blank">https://huggingface.co/join</a></li>
+<li>Une image d'un seul objet, bien visible. La page conseille une image déjà détourée (fond transparent).</li>
+<li><strong>Prix</strong> : 0 € dans la limite du quota. L'abonnement PRO et les crédits sont payants et ne sont pas nécessaires pour suivre ce guide.</li>
+</ul>
+<h2>Étapes</h2>
+<ol>
+<li>Crée ton compte gratuit ou connecte-toi sur <a href="https://huggingface.co" rel="noopener" target="_blank">https://huggingface.co</a></li>
+<li>Ouvre la page officielle de Microsoft : <a href="https://huggingface.co/spaces/microsoft/TRELLIS.2" rel="noopener" target="_blank">https://huggingface.co/spaces/microsoft/TRELLIS.2</a></li>
+<li>Dépose ton image dans la case <strong>Image Prompt</strong>.</li>
+<li>Laisse les réglages tels quels pour un premier essai.</li>
+<li>Clique sur <strong>Generate GLB</strong> et attends, sans fermer la page.</li>
+<li>Quand le bouton <strong>Download GLB</strong> apparaît, clique dessus pour enregistrer ton fichier.</li>
+<li>Ouvre le fichier avec un logiciel ou une visionneuse 3D.</li>
+</ol>
+<h2>Si ça coince</h2>
+<ul>
+<li><strong>Message de quota dépassé</strong> : vérifie que tu es connecté. S'il ne te reste pas assez de temps de calcul, attends : le quota revient 24 heures après ta première utilisation.</li>
+<li><strong>L'attente est longue</strong> : la machine est partagée, il peut y avoir une file.</li>
+<li><strong>Le résultat est raté</strong> : essaie une image plus nette, avec un seul objet bien séparé du fond.</li>
+<li><strong>Petits trous dans le modèle</strong> : Microsoft indique que c'est possible. Pour une impression 3D, il peut falloir les réparer.</li>
+</ul>
+<h2>Honnêteté</h2>
+<ul>
+<li>Attention aux sites au nom proche qui font payer : utilise seulement le lien officiel ci-dessus.</li>
+<li>Ton image est envoyée sur le serveur de Hugging Face, gardée temporairement puis supprimée à la fin de la session, selon la page. N'envoie rien de privé ou de sensible.</li>
+<li>L'IA devine les faces que la photo ne montre pas : le résultat peut différer de l'objet réel.</li>
+<li>Sources officielles : <a href="https://huggingface.co/spaces/microsoft/TRELLIS.2" rel="noopener" target="_blank">https://huggingface.co/spaces/microsoft/TRELLIS.2</a>, <a href="https://github.com/microsoft/TRELLIS.2" rel="noopener" target="_blank">https://github.com/microsoft/TRELLIS.2</a>, <a href="https://huggingface.co/microsoft/TRELLIS.2-4B" rel="noopener" target="_blank">https://huggingface.co/microsoft/TRELLIS.2-4B</a>, <a href="https://huggingface.co/docs/hub/spaces-zerogpu" rel="noopener" target="_blank">https://huggingface.co/docs/hub/spaces-zerogpu</a>, <a href="https://huggingface.co/spaces/microsoft/TRELLIS.2/raw/main/app.py" rel="noopener" target="_blank">https://huggingface.co/spaces/microsoft/TRELLIS.2/raw/main/app.py</a></li>
+</ul>
+<div class="regle"><strong>Règle d'or</strong> : teste d'abord avec une photo d'objet sans rien de personnel.</div>
+<div class="suite"><strong>Ce guide t'a servi ?</strong><br>Suis le compte pour le prochain outil IA, expliqué simplement.<br><a class="btn" href="https://www.instagram.com/max.ia.officiel/" rel="noopener">Suivre @max.ia.officiel</a></div>
+<p class="pied">Max IA · guide gratuit · aucun suivi sur cette page.</p></div>
+<script>window.__PROMPTS=["Ce que tu auras à la fin : un fichier 3D au format GLB, créé par une IA à partir d'une seule image. Le modèle est publié par Microsoft sous licence MIT.\n\nÀ lire avant : un compte Hugging Face gratuit est nécessaire. Sans compte, le quota est de 2 minutes par jour, alors que la page en réserve 4 (240 secondes) pour démarrer. Avec un compte gratuit, tu as 5 minutes de calcul par jour : ça fait peu d'essais.\n\n## Ce qu'il faut avant\n- Un navigateur et un compte Hugging Face gratuit : https://huggingface.co/join\n- Une image d'un seul objet, bien visible. La page conseille une image déjà détourée (fond transparent).\n- Prix : 0 € dans la limite du quota. L'abonnement PRO et les crédits sont payants et ne sont pas nécessaires pour suivre ce guide.\n\n## Étapes\n1. Crée ton compte gratuit ou connecte-toi sur https://huggingface.co\n2. Ouvre la page officielle de Microsoft : https://huggingface.co/spaces/microsoft/TRELLIS.2\n3. Dépose ton image dans la case Image Prompt.\n4. Laisse les réglages tels quels pour un premier essai.\n5. Clique sur Generate GLB et attends, sans fermer la page.\n6. Quand le bouton Download GLB apparaît, clique dessus pour enregistrer ton fichier.\n7. Ouvre le fichier avec un logiciel ou une visionneuse 3D.\n\n## Si ça coince\n- Message de quota dépassé : vérifie que tu es connecté. S'il ne te reste pas assez de temps de calcul, attends : le quota revient 24 heures après ta première utilisation.\n- L'attente est longue : la machine est partagée, il peut y avoir une file.\n- Le résultat est raté : essaie une image plus nette, avec un seul objet bien séparé du fond.\n- Petits trous dans le modèle : Microsoft indique que c'est possible. Pour une impression 3D, il peut falloir les réparer.\n\n## Honnêteté\n- Attention aux sites au nom proche qui font payer : utilise seulement le lien officiel ci-dessus.\n- Ton image est envoyée sur le serveur de Hugging Face, gardée temporairement puis supprimée à la fin de la session, selon la page. N'envoie rien de privé ou de sensible.\n- L'IA devine les faces que la photo ne montre pas : le résultat peut différer de l'objet réel.\n- Sources officielles : https://huggingface.co/spaces/microsoft/TRELLIS.2, https://github.com/microsoft/TRELLIS.2, https://huggingface.co/microsoft/TRELLIS.2-4B, https://huggingface.co/docs/hub/spaces-zerogpu, https://huggingface.co/spaces/microsoft/TRELLIS.2/raw/main/app.py\n\nRègle d'or : teste d'abord avec une photo d'objet sans rien de personnel."];</script><script>(function(){var P=window.__PROMPTS||[];function copie(t,b){var fin=function(){var o=b.textContent;b.textContent='Copié ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1800)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(fin,function(){vieux(t);fin()})}else{vieux(t);fin()}}
+function vieux(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+document.addEventListener('click',function(e){var b=e.target.closest('.copier');if(!b)return;var n=b.getAttribute('data-n');copie(n==='tous'?P.join('\n\n---\n\n'):P[+n],b)})})();</script></body></html>
